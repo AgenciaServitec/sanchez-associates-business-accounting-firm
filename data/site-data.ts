@@ -11,9 +11,6 @@ export interface EntityLogo {
   src: string;
 }
 
-// Correo: estudiocontableempresarialsanc@gmail.com
-// Clave: Ew+6%%5%w*3F
-
 export const SITE_INFO = {
   shortName: "E.C.E.S.",
   name: "Estudio Contable Empresarial Sánchez & Asociados",
