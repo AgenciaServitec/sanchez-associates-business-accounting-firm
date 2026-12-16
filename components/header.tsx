@@ -85,7 +85,7 @@ export function Header() {
               className="inline-flex items-center gap-1.5"
             >
               <IconBrandWhatsapp className="size-3.5" stroke={1.75} />
-              <span>Consulta Gratuita</span>
+              <span>Consulta de Asesoría</span>
             </a>
           </Button>
         </Container>
@@ -191,7 +191,7 @@ export function Header() {
                   className="inline-flex items-center justify-center gap-2"
                 >
                   <IconBrandWhatsapp className="size-4" stroke={1.75} />
-                  <span>Solicitar Primera Asesoría Gratuita</span>
+                  <span>Consulta de Asesoría</span>
                 </a>
               </Button>
             </Container>
